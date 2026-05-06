@@ -5,9 +5,9 @@
   "main": "dist/index.js",
   "scripts": {
     "postinstall": "prisma generate --schema=../database/schema.prisma",
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc",
-    "start": "node dist/index.js"
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js"
   },
   "dependencies": {
     "@coral-xyz/anchor": "^0.32.1",

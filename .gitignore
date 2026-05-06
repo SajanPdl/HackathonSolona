@@ -9,9 +9,6 @@ pnpm-lock.yaml
 dist/
 build/
 coverage/
-.env
-.env.*
-.env.local
 .next
 spec.md
 # Python
@@ -29,7 +26,6 @@ pip-wheel-metadata/
 .coverage
 
 # IDEs and editors
-.vscode/
 .idea/
 *.iml
 *.sublime-workspace
@@ -68,3 +64,4 @@ node_modules/
 coverage/
 
 # End of .gitignore
+config.bat
